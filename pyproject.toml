@@ -1,0 +1,14 @@
+[project]
+name = "funasr-realtime-audio-transcription"
+version = "2.0.0"
+description = "Real-time audio transcription based on FunASR"
+requires-python = "==3.13.*"
+dependencies = [
+  "fastapi>=0.110,<1.0",
+  "python-multipart>=0.0.9,<1.0",
+  "uvicorn[standard]>=0.27,<1.0",
+  "websockets>=12,<16",
+]
+
+[tool.uv]
+package = false
